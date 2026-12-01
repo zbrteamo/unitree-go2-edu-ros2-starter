@@ -10,6 +10,8 @@ This repository provides a safe, hardware-verified **Unitree Go2 EDU ROS 2 onboa
 
 ## 1. Global Onboarding Flow & Starter Guides
 
+![Unitree Quadrupeds Comparison Matrix (As2 EDU, B2, B2-W, Go2 EDU & Go2-W)](assets/diagram_04_quadrupeds_as2_b2_go2_matrix.webp)
+
 ![GUMA Robotics Global Hardware & 1-on-1 Coaching Flow](assets/diagram_02_guma_global_coaching_flow.webp)
 
 | Resource | What It Solves | Path |
@@ -46,6 +48,8 @@ This repository provides a safe, hardware-verified **Unitree Go2 EDU ROS 2 onboa
 - **Go2 & B2 ROS 2 / DDS Custom Development Guide**: <https://www.lllrobots.com/en/insights/unitree-go2-b2-ros2-dds-custom-dev.html?utm_source=github&utm_medium=referral&utm_campaign=go2_edu_starter>
 
 - **Unitree B2 Thermal Inspection Pilot Integration**: <https://www.lllrobots.com/en/solutions/unitree-b2-thermal-inspection-pilot.html?utm_source=github&utm_medium=referral&utm_campaign=go2_edu_starter>
+
+- **As2 EDU vs. B2 vs. Go2-W Industrial TCO & LowCmd Access Guide**: <https://www.lllrobots.com/en/insights/unitree-as2-edu-b2-go2w-industrial-tco.html?utm_source=github&utm_medium=referral&utm_campaign=go2_edu_starter>
 
 - **Related Guides & Demo**: [Unitree Go2-W Specs](https://www.lllrobots.com/en/products/go2-w.html?utm_source=github&utm_medium=referral&utm_campaign=go2_edu_starter) · [B2 / Go2-W Industrial SLAM Checklist](https://www.lllrobots.com/en/insights/unitree-b2-go2w-industrial-slam-inspection-checklist.html?utm_source=github&utm_medium=referral&utm_campaign=go2_edu_starter) · [Interactive 3D System Demo](https://www.lllrobots.com/studio-demo/?utm_source=github&utm_medium=referral&utm_campaign=go2_edu_starter) · [GUMA Robotics Shanghai Showroom](https://www.lllrobots.com/en/shanghai-showroom.html?utm_source=github&utm_medium=referral&utm_campaign=go2_edu_starter) · WhatsApp Business: [+86 199 0379 9558](https://wa.me/8619903799558)
 
