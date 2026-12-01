@@ -43,6 +43,10 @@ This repository provides a safe, hardware-verified **Unitree Go2 EDU ROS 2 onboa
 
 - **Request Go2 EDU (U1–U4) Quote or 1-on-1 ROS 2 Onboarding**: <https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=referral&utm_campaign=go2_edu_starter&source=go2-edu>
 
+- **Go2 & B2 ROS 2 / DDS Custom Development Guide**: <https://www.lllrobots.com/en/insights/unitree-go2-b2-ros2-dds-custom-dev.html?utm_source=github&utm_medium=referral&utm_campaign=go2_edu_starter>
+
+- **Unitree B2 Thermal Inspection Pilot Integration**: <https://www.lllrobots.com/en/solutions/unitree-b2-thermal-inspection-pilot.html?utm_source=github&utm_medium=referral&utm_campaign=go2_edu_starter>
+
 - **Related Guides & Demo**: [Unitree Go2-W Specs](https://www.lllrobots.com/en/products/go2-w.html?utm_source=github&utm_medium=referral&utm_campaign=go2_edu_starter) · [B2 / Go2-W Industrial SLAM Checklist](https://www.lllrobots.com/en/insights/unitree-b2-go2w-industrial-slam-inspection-checklist.html?utm_source=github&utm_medium=referral&utm_campaign=go2_edu_starter) · [Interactive 3D System Demo](https://www.lllrobots.com/studio-demo/?utm_source=github&utm_medium=referral&utm_campaign=go2_edu_starter) · [GUMA Robotics Shanghai Showroom](https://www.lllrobots.com/en/shanghai-showroom.html?utm_source=github&utm_medium=referral&utm_campaign=go2_edu_starter) · WhatsApp Business: [+86 199 0379 9558](https://wa.me/8619903799558)
 
 ## 5. License
