@@ -25,7 +25,9 @@ This repository provides a safe, hardware-verified **Unitree Go2 EDU ROS 2 onboa
 | **Safe Read-Only Python State Probe** | Subscribes to `rt/sportmodestate` or `rt/lowstate` wrapped in `try / finally: sub.Close()` (zero motor writes) | [scripts/go2_readonly_state_probe.py](scripts/go2_readonly_state_probe.py) |
 | **Offline Pre-Flight YAML Auditor** | Verifies Go2 EDU tier flags and safety boundaries before bench bring-up | [scripts/check_go2_preflight_yaml.py](scripts/check_go2_preflight_yaml.py) |
 
-## 2. Companion Unitree Open-Source Repositories (4-Repo Cluster)
+## 2. Companion Unitree Open-Source Repositories (5-Repo Cluster)
+
+- **Awesome Unitree Master Index (19 Official Repos + 5 Hardware Matrices)**: [awesome-unitree-sdk2-ros2](https://github.com/zbrteamo/awesome-unitree-sdk2-ros2)
 
 - Companion R1-7a SDK & hand-eye calibration toolkit (UniCalib v0.2.1 + fail-closed auditor + unit tests): <https://github.com/zbrteamo/unitree-r1-7a-hand-eye-calibration>
 
