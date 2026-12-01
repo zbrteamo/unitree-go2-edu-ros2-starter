@@ -8,7 +8,9 @@ This repository provides a safe, hardware-verified **Unitree Go2 EDU ROS 2 onboa
 
 ![Official Unitree B2 industrial heavy-payload quadruped platform](https://www.lllrobots.com/assets/unitree_official/b2/card.jpg)
 
-## 1. Starter Guides, Configs & Read-Only Scripts
+## 1. Global Onboarding Flow & Starter Guides
+
+![GUMA Robotics Global Hardware & 1-on-1 Coaching Flow](assets/diagram_02_guma_global_coaching_flow.webp)
 
 | Resource | What It Solves | Path |
 | --- | --- | --- |
