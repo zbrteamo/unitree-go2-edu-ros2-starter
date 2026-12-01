@@ -1,0 +1,19 @@
+# go2_edu_onboarding_preflight.yaml
+# Minimum procurement, read-only ROS 2 bring-up, and architecture boundary baseline for Unitree Go2 EDU.
+procurement_check:
+  target_trim: "Unitree_Go2_EDU_U1_to_U4"
+  block_closed_air_pro_for_lowlevel_sdk: true
+  written_orin_tops_tier_confirmed: true
+  written_lidar_and_battery_15000mah_confirmed: true
+
+ros2_readonly_bringup:
+  ubuntu_version: "22.04"
+  ros_distro: "humble"
+  cyclonedds_version: "0.10.2"
+  pin_direct_ethernet_nic: true
+  verify_readonly_topics_before_motion: true
+  enforce_explicit_channel_close: true       # avoids unitree_sdk2_python#197 GC segfault
+
+architecture_boundaries:
+  go2_series_remote_ssh_fleet_managed: false # Go2 / Go2-W factory WebRTC excluded from remote SSH fleet ops
+  require_clear_floor_and_estop: true

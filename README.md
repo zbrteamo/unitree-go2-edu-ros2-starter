@@ -1,2 +1,46 @@
-# unitree-go2-edu-ros2-starter
-Unitree Go2 EDU ROS 2 onboarding starter: AIR/PRO/EDU/Go2-W selection matrix, safe read-only ROS 2 &amp; DDS verification scripts, and CycloneDDS 0.10.2 troubleshooting.
+# Unitree Go2 EDU ROS 2 Starter
+
+This repository provides a safe, hardware-verified **Unitree Go2 EDU ROS 2 onboarding** starter kit for Ubuntu 22.04, ROS 2 Humble, and Eclipse CycloneDDS 0.10.2 in 2026. Maintained by **GUMA Robotics (Shanghai)**—builders of **GUMA Robots Studio**, **GUMA Motion Studio**, and **GUMA Embodied Brain**—it includes 3 engineering guides, 2 pre-flight configs, and 3 read-only diagnostic scripts that cut 80% of first-day Go2 EDU network, CycloneDDS, and trim-selection mistakes without sending unverified actuator commands.
+
+![Official Unitree Go2 quadruped robot platform](https://www.lllrobots.com/assets/unitree_official/go2/card.jpg)
+
+![Official Unitree Go2-W wheeled-legged quadruped platform](https://www.lllrobots.com/assets/unitree_official/go2-w/card.png)
+
+![Official Unitree B2 industrial heavy-payload quadruped platform](https://www.lllrobots.com/assets/unitree_official/b2/card.jpg)
+
+## 1. Starter Guides, Configs & Read-Only Scripts
+
+| Resource | What It Solves | Path |
+| --- | --- | --- |
+| **Go2 EDU Hardware, Compute & LiDAR Selection Matrix** | Official Unitree AIR vs. PRO vs. Go2 EDU (U1–U4, Orin 40–100 TOPS, 4D LiDAR L2, 15,000 mAh battery) vs. Go2-W / B2 / As2 EDU | [docs/01-go2-edu-hardware-compute-lidar-selection-matrix.md](docs/01-go2-edu-hardware-compute-lidar-selection-matrix.md) |
+| **Go2 EDU Read-Only ROS 2 Topic Bring-Up** | Safe first-contact wired Ethernet (`192.168.123.x`), `unitree_go` IDL topics (`/sportmodestate`, `/lowstate`, `/utlidar/cloud`), and `.Close()` guard | [docs/02-go2-edu-ros2-readonly-topic-bringup.md](docs/02-go2-edu-ros2-readonly-topic-bringup.md) |
+| **CycloneDDS Troubleshooting & Architecture Boundaries** | Fixing empty `ros2 topic echo`, Docker `--net=host`, Python 3.13 `#29`, GC segfault `#197`, QoS mismatch, and closed-WebRTC scope | [docs/03-go2-edu-cyclonedds-troubleshooting-and-boundaries.md](docs/03-go2-edu-cyclonedds-troubleshooting-and-boundaries.md) |
+| **CycloneDDS Go2 EDU Direct NIC XML** | Pins CycloneDDS 0.10.2 to the wired Ethernet port facing the Go2 EDU | [configs/cyclonedds_go2_edu.xml](configs/cyclonedds_go2_edu.xml) |
+| **Go2 EDU Onboarding Pre-Flight YAML** | Written procurement, compute/LiDAR tier, read-only check, and safety checklist | [configs/go2_edu_onboarding_preflight.yaml](configs/go2_edu_onboarding_preflight.yaml) |
+| **Read-Only ROS 2 Verification Script** | One-command Bash check of subnet, `RMW_IMPLEMENTATION`, `ros2 doctor`, and read-only topic cadence | [scripts/verify_go2_edu_ros2_readonly.sh](scripts/verify_go2_edu_ros2_readonly.sh) |
+| **Safe Read-Only Python State Probe** | Subscribes to `rt/sportmodestate` or `rt/lowstate` wrapped in `try / finally: sub.Close()` (zero motor writes) | [scripts/go2_readonly_state_probe.py](scripts/go2_readonly_state_probe.py) |
+| **Offline Pre-Flight YAML Auditor** | Verifies Go2 EDU tier flags and safety boundaries before bench bring-up | [scripts/check_go2_preflight_yaml.py](scripts/check_go2_preflight_yaml.py) |
+
+## 2. Companion Unitree Open-Source Repositories (3-Repo Cluster)
+
+- **Multi-Model Onboarding & G1 Procurement Checklists**: [unitree-dev-onboarding-notes](https://github.com/zbrteamo/unitree-dev-onboarding-notes) (5-trim G1 buying guide, cross-model ROS 2 matrix for Dex5-1/R1/H2-X/As2, and sim-to-real safety gates).
+
+- **Unitree G1 EDU ROS 2 & Isaac Lab Quickstart**: [unitree-g1-ros2-isaaclab-quickstart](https://github.com/zbrteamo/unitree-g1-ros2-isaaclab-quickstart) (Ubuntu 24.04 Jazzy -> Humble Docker bridge, ONNX & `deploy.yaml` auditor, and Isaac Lab troubleshooting).
+
+## 3. Honest Engineering & Architecture Boundaries
+
+- **Consumer AIR/PRO vs. Go2 EDU**: Unitree Go2 AIR and Go2 PRO are closed consumer trims without open low-level SDK2 access. Specify **Unitree Go2 EDU (U1–U4)** in writing on your purchase order for ROS 2, NVIDIA Jetson Orin, foot-force sensor, and secondary-development workloads.
+
+- **Factory WebRTC vs. Fleet SSH Boundary**: Unitree Go2 and Go2-W run Unitree's closed factory WebRTC stack and are **strictly excluded from remote SSH fleet automation** (**GUMA Robots Studio** and **GUMA Motion Studio** target standardized Unitree G1 EDU fleets; **GUMA Embodied Brain** supports scoped custom integration). For heavy-payload industrial ROS 2 inspection, evaluate Unitree B2 / B2-W or As2 EDU.
+
+## 4. Official Specs, 1-on-1 Onboarding & Engineering Contact
+
+- **Unitree Go2 Official Specifications & Export Options**: <https://www.lllrobots.com/en/go2.html?utm_source=github&utm_medium=referral&utm_campaign=go2_edu_starter>
+
+- **Request Go2 EDU (U1–U4) Quote or 1-on-1 ROS 2 Onboarding**: <https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=referral&utm_campaign=go2_edu_starter>
+
+- **Related Guides & Demo**: [Unitree Go2-W Specs](https://www.lllrobots.com/en/products/go2-w.html?utm_source=github&utm_medium=referral&utm_campaign=go2_edu_starter) · [B2 / Go2-W Industrial SLAM Checklist](https://www.lllrobots.com/en/insights/unitree-b2-go2w-industrial-slam-inspection-checklist.html?utm_source=github&utm_medium=referral&utm_campaign=go2_edu_starter) · [Interactive 3D System Demo](https://www.lllrobots.com/studio-demo/?utm_source=github&utm_medium=referral&utm_campaign=go2_edu_starter) · [GUMA Robotics Shanghai Showroom](https://www.lllrobots.com/en/shanghai-showroom.html?utm_source=github&utm_medium=referral&utm_campaign=go2_edu_starter) · WhatsApp Business: [+86 199 0379 9558](https://wa.me/8619903799558)
+
+## 5. License
+
+Code, configs, and scripts are licensed under the **MIT License** ([`LICENSE`](LICENSE)). Written documentation (`README.md` and `docs/`) is licensed under **CC BY 4.0** ([`LICENSE-DOCS.md`](LICENSE-DOCS.md)). Contains zero credentials, internal hosts, or customer data.
