@@ -40,7 +40,7 @@ All baseline figures align with official Unitree public documentation; exact bun
 ---
 
 **Ordering Unitree Go2 EDU (U1–U4) for a university lab or research team?**
-[Unitree Go2 Official Specs](https://www.lllrobots.com/en/go2.html?utm_source=github&utm_medium=referral&utm_campaign=go2_edu_starter) ·
-[Request Itemized Quote & 1-on-1 Onboarding](https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=referral&utm_campaign=go2_edu_starter) ·
+[Unitree Go2 Official Specs](https://www.lllrobots.com/en/products/go2-edu.html?utm_source=github&utm_medium=referral&utm_campaign=go2_edu_starter) ·
+[Request Itemized Quote & 1-on-1 Onboarding](https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=referral&utm_campaign=go2_edu_starter&source=go2-edu) ·
 [Unitree Go2-W Specs](https://www.lllrobots.com/en/products/go2-w.html?utm_source=github&utm_medium=referral&utm_campaign=go2_edu_starter) ·
 [WhatsApp +86 199 0379 9558](https://wa.me/8619903799558)

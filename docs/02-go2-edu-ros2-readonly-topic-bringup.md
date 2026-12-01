@@ -44,7 +44,7 @@ python3 scripts/go2_readonly_state_probe.py --nic enp3s0 --topic rt/sportmodesta
 ---
 
 **Need 1-on-1 ROS 2 bring-up coaching for your Unitree Go2 EDU lab?**
-[Unitree Go2 Official Page](https://www.lllrobots.com/en/go2.html?utm_source=github&utm_medium=referral&utm_campaign=go2_edu_starter) ·
-[Contact GUMA Robotics Engineers](https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=referral&utm_campaign=go2_edu_starter) ·
+[Unitree Go2 Official Page](https://www.lllrobots.com/en/products/go2-edu.html?utm_source=github&utm_medium=referral&utm_campaign=go2_edu_starter) ·
+[Contact GUMA Robotics Engineers](https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=referral&utm_campaign=go2_edu_starter&source=go2-edu) ·
 [High-Level vs. Low-Level SDK2 Guide](https://www.lllrobots.com/en/insights/unitree-sdk2-high-level-vs-low-level-control-safety-checklist.html?utm_source=github&utm_medium=referral&utm_campaign=go2_edu_starter) ·
 [Interactive 3D System Demo](https://www.lllrobots.com/studio-demo/?utm_source=github&utm_medium=referral&utm_campaign=go2_edu_starter)

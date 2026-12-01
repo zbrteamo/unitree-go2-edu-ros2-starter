@@ -30,7 +30,7 @@
 ---
 
 **Stuck on Go2 EDU CycloneDDS or scoping an academic/industrial quadruped pilot?**
-[Unitree Go2 Official Page](https://www.lllrobots.com/en/go2.html?utm_source=github&utm_medium=referral&utm_campaign=go2_edu_starter) ·
-[Get Written Engineering Advice / Quote](https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=referral&utm_campaign=go2_edu_starter) ·
+[Unitree Go2 Official Page](https://www.lllrobots.com/en/products/go2-edu.html?utm_source=github&utm_medium=referral&utm_campaign=go2_edu_starter) ·
+[Get Written Engineering Advice / Quote](https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=referral&utm_campaign=go2_edu_starter&source=go2-edu) ·
 [B2 / Go2-W Industrial SLAM Checklist](https://www.lllrobots.com/en/insights/unitree-b2-go2w-industrial-slam-inspection-checklist.html?utm_source=github&utm_medium=referral&utm_campaign=go2_edu_starter) ·
 [GUMA Robotics Shanghai Showroom](https://www.lllrobots.com/en/shanghai-showroom.html?utm_source=github&utm_medium=referral&utm_campaign=go2_edu_starter)
