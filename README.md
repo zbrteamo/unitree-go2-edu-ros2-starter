@@ -8,6 +8,17 @@ This repository provides a safe, hardware-verified **Unitree Go2 EDU ROS 2 onboa
 
 ![Official Unitree B2 industrial heavy-payload quadruped platform](https://www.lllrobots.com/assets/unitree_official/b2/card.jpg)
 
+
+<!-- TOP_SANDBOX_3D_CTA:START -->
+## Interactive 3D Sandbox & 1080P Real-Robot Demos
+
+- **Zero-Login 25,645-Point Real-Robot 3D Virtual Sandbox**: [Launch GUMA Robots Studio 3D Sandbox](https://www.lllrobots.com/studio-demo/?lang=en&utm_source=github&utm_medium=readme_top&utm_campaign=unitree-go2-edu-ros2-starter) — test multi-robot LiDAR point-cloud scenes, navigation paths, and fleet workflows directly in your browser with zero account signup.
+
+- **1080P Real-Robot Autonomous Footage**: [Watch GUMA Robots Studio 1080P Demos](https://www.lllrobots.com/en/studio.html?utm_source=github&utm_medium=readme_top&utm_campaign=unitree-go2-edu-ros2-starter) — real-hardware showroom navigation, autonomous box-carrying workflows, and deployment architecture.
+
+- **1080P Performance & Motion Console**: [Explore GUMA Motion Studio 1080P Demos](https://www.lllrobots.com/en/motion-studio.html?utm_source=github&utm_medium=readme_top&utm_campaign=unitree-go2-edu-ros2-starter) — 7-mode motion playback and live choreography control for complete Unitree humanoid platforms.
+<!-- TOP_SANDBOX_3D_CTA:END -->
+
 ## 1. Global Onboarding Flow & Starter Guides
 
 ![Unitree Quadrupeds Comparison Matrix (As2 EDU, B2, B2-W, Go2 EDU & Go2-W)](assets/diagram_04_quadrupeds_as2_b2_go2_matrix.webp)
