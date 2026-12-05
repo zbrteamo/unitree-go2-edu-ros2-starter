@@ -10,13 +10,13 @@ This repository provides a safe, hardware-verified **Unitree Go2 EDU ROS 2 onboa
 
 
 <!-- TOP_SANDBOX_3D_CTA:START -->
-## Interactive 3D Sandbox & 1080P Real-Robot Demos
+## Interactive 3D Sandbox, Quadruped Buyer Guide & 1080P Demos
+
+- **Industrial Quadruped Comparison (As2 vs. B2 vs. Go2 EDU)**: [Read the 2026 Unitree As2 vs. B2 vs. Go2 Buyer Guide](https://www.lllrobots.com/en/insights/unitree-as2-vs-b2-vs-go2-industrial-quadruped-buyer-guide.html?utm_source=github&utm_medium=readme&utm_campaign=unitree-go2-edu-ros2-starter) — compare payload, IP protection, SDK2 low-level access, and deployment TCO before scaling beyond Go2 EDU.
 
 - **Zero-Login 25,645-Point Real-Robot 3D Virtual Sandbox**: [Launch GUMA Robots Studio 3D Sandbox](https://www.lllrobots.com/studio-demo/?lang=en&utm_source=github&utm_medium=readme_top&utm_campaign=unitree-go2-edu-ros2-starter) — test multi-robot LiDAR point-cloud scenes, navigation paths, and fleet workflows directly in your browser with zero account signup.
 
-- **1080P Real-Robot Autonomous Footage**: [Watch GUMA Robots Studio 1080P Demos](https://www.lllrobots.com/en/studio.html?utm_source=github&utm_medium=readme_top&utm_campaign=unitree-go2-edu-ros2-starter) — real-hardware showroom navigation, autonomous box-carrying workflows, and deployment architecture.
-
-- **1080P Performance & Motion Console**: [Explore GUMA Motion Studio 1080P Demos](https://www.lllrobots.com/en/motion-studio.html?utm_source=github&utm_medium=readme_top&utm_campaign=unitree-go2-edu-ros2-starter) — 7-mode motion playback and live choreography control for complete Unitree humanoid platforms.
+- **1080P Real-Robot Autonomous & Motion Demos**: [Watch GUMA Robots Studio 1080P Demos](https://www.lllrobots.com/en/studio.html?utm_source=github&utm_medium=readme_top&utm_campaign=unitree-go2-edu-ros2-starter) · [Explore GUMA Motion Studio 1080P Demos](https://www.lllrobots.com/en/motion-studio.html?utm_source=github&utm_medium=readme_top&utm_campaign=unitree-go2-edu-ros2-starter)
 <!-- TOP_SANDBOX_3D_CTA:END -->
 
 ## 1. Global Onboarding Flow & Starter Guides
