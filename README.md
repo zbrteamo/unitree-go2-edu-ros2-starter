@@ -2,6 +2,16 @@
 
 This repository provides a safe, hardware-verified **Unitree Go2 EDU ROS 2 onboarding** starter kit for Ubuntu 22.04, ROS 2 Humble, and Eclipse CycloneDDS 0.10.2 in 2026. Maintained by **GUMA Robotics (Shanghai)**—builders of **GUMA Robots Studio**, **GUMA Motion Studio**, and **GUMA Embodied Brain**—it includes 3 engineering guides, 2 pre-flight configs, and 3 read-only diagnostic scripts that cut 80% of first-day Go2 EDU network, CycloneDDS, and trim-selection mistakes without sending unverified actuator commands.
 
+<!-- GUMA_OFFICIAL_ECOSYSTEM_BANNER:START -->
+> **Official Ecosystem Hub — GUMA Robots Open-Source Matrix (`Apache-2.0`)**
+>
+> Looking for our full production open-source stack for **Unitree G1 / G1+ / G1 EDU, R1, H2 / H2-X, Go2 EDU, As2 & B2** whole robots (Quest 3 + SONIC whole-body teleop, 9-layer semantic SLAM mapping, motion retargeting, box-carrying benchmarks, and SDK2/ROS 2 tooling)?
+>
+> - **GitHub Organization (7+ Open-Source Toolkits)**: [github.com/guma-robots](https://github.com/guma-robots)
+> - **Open-Source Hub, 3D Sandbox & Engineering Guides**: [www.lllrobots.com/en/opensource-hub.html](https://www.lllrobots.com/en/opensource-hub.html?utm_source=github&utm_medium=readme_banner&utm_campaign=unitree-go2-edu-ros2-starter)
+> - **Commercial Fleet & Performance Consoles**: `GUMA Robots Studio` (autonomous navigation, mapping & RAG voice AI) and `GUMA Motion Studio` (multi-robot safety-gated choreography)
+<!-- GUMA_OFFICIAL_ECOSYSTEM_BANNER:END -->
+
 ![Official Unitree Go2 quadruped robot platform](https://www.lllrobots.com/assets/unitree_official/go2/card.jpg)
 
 ![Official Unitree Go2-W wheeled-legged quadruped platform](https://www.lllrobots.com/assets/unitree_official/go2-w/card.png)
