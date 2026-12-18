@@ -26,6 +26,19 @@ This repository provides a safe, hardware-verified **Unitree Go2 EDU ROS 2 onboa
 </div>
 <!-- GUMA_OFFICIAL_STUDIO_BANNER:END -->
 
+<!-- R47_2026_VISUAL_HERO:START -->
+<div align="center">
+  <table>
+    <tr>
+      <td width="50%" align="center"><img src="https://www.lllrobots.com/assets/media/real_20261218_sgcc_substation_field.webp" alt="Unitree quadruped substation navigation starter 2026"><br><sub><strong>2026 Real Hardware Field Clip</strong> · <a href="https://www.lllrobots.com/studio-demo/?utm_source=github&utm_medium=readme_r47&utm_campaign=unitree-go2-edu-ros2-starter">Robots Studio Sandbox</a></sub></td>
+      <td width="50%" align="center"><img src="https://www.lllrobots.com/assets/media/real_20261218_substation_sim_patrol.webp" alt="Unitree Go2 and B2 patrol simulation 2026"><br><sub><strong>Export, Duty &amp; 48-Pt Used Guides</strong> · <a href="https://robotandpet.com/en/guides/eu-ce-vat-ddp-robot-import.html?utm_source=github&utm_medium=readme_r47&utm_campaign=unitree-go2-edu-ros2-starter">EU CE/DDP Guide</a> · <a href="https://robotandpet.com/guides/faq.html?utm_source=github&utm_medium=readme_r47&utm_campaign=unitree-go2-edu-ros2-starter">中文 FAQ</a></sub></td>
+    </tr>
+  </table>
+  <p><strong>30-Second Quickstart:</strong> <code>git clone https://github.com/guma-robots/unitree-go2-edu-sdk2-ros2-preflight-checker.git && cd unitree-go2-edu-sdk2-ros2-preflight-checker && PYTHONPATH=src python3 -m unitree_go2_preflight.cli demo</code></p>
+  <p><a href="https://www.lllrobots.com/daq-demo/?utm_source=github&utm_medium=readme_r47&utm_campaign=unitree-go2-edu-ros2-starter"><strong>DAQ Center (No Login)</strong></a> · <a href="https://www.lllrobots.com/motion-demo/?utm_source=github&utm_medium=readme_r47&utm_campaign=unitree-go2-edu-ros2-starter"><strong>Motion Studio Demo</strong></a> · <a href="https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=readme_r47&utm_campaign=unitree-go2-edu-ros2-starter"><strong>GUMA Fleet Quote</strong></a> · <a href="https://robotandpet.com/en/guides/brand-unitree.html?utm_source=github&utm_medium=readme_r47&utm_campaign=unitree-go2-edu-ros2-starter"><strong>JiFuBao Unitree 48-Pt Guide</strong></a></p>
+</div>
+<!-- R47_2026_VISUAL_HERO:END -->
+
 ![Official Unitree Go2 quadruped robot platform](https://www.lllrobots.com/assets/unitree_official/go2/card.jpg)
 
 ![Official Unitree Go2-W wheeled-legged quadruped platform](https://www.lllrobots.com/assets/unitree_official/go2-w/card.png)
