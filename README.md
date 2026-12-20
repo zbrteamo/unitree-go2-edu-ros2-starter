@@ -1,9 +1,16 @@
 # Unitree Go2 EDU ROS 2 Starter
 
 <!-- JIFUBAO_TOP_DESK:START -->
-> **Overseas New Unitree / Event Rental (EXW-DDP, custom quote · `400-160-6010`)**: [**Wholesale Quote**](https://www.lllrobots.com/en/wholesale-quote.html?utm_source=github&utm_medium=readme_top15&utm_campaign=unitree-go2-edu-ros2-starter) | [**Event Rental**](https://www.lllrobots.com/en/services/robot-rental.html?utm_source=github&utm_medium=readme_top15&utm_campaign=unitree-go2-edu-ros2-starter) *(H1-2/H2/H2-X for research & static display only; stage choreography uses G1/R1)*
-> **48-Pt Inspected Used Unitree Export (`400-110-1606`)**: [**JiFuBao (`robotandpet.com`)**](https://robotandpet.com/guides/brand-unitree.html?utm_source=github&utm_medium=readme_top15&utm_campaign=unitree-go2-edu-ros2-starter) — live Shanghai bench-test video & battery health logs
-> **Custom Enterprise Dev & Shanghai Tech Tour**: [**Go2 EDU / B2 Patrol & University ROS 2 Dev (IP67; Ex zones require B2-Ex)**](https://www.lllrobots.com/solutions/power-grid-substation-inspection.html?utm_source=github&utm_medium=readme_top15&utm_campaign=unitree-go2-edu-ros2-starter) | [**Book Shanghai Showroom / Overseas Tech Tour**](https://www.lllrobots.com/en/shanghai-showroom.html?utm_source=github&utm_medium=readme_top15&utm_campaign=unitree-go2-edu-ros2-starter)
+> **Direct Hardware & Engineering Desk**: WhatsApp [**`+86 199 0379 9558`**](https://wa.me/8619903799558) | [**Direct Quote & Email Desk**](https://www.lllrobots.com/en/contact.html?utm_source=github&utm_medium=readme_top_r64&utm_campaign=unitree-go2-edu-ros2-starter) | CN `400-160-6010` / Used `400-110-1606`
+> **New Unitree Export & Event Rental (EXW-DDP, custom quote)**: [**goomrobot.com Wholesale Quote**](https://goomrobot.com/en/wholesale-quote.html?utm_source=github&utm_medium=readme_top_r64&utm_campaign=unitree-go2-edu-ros2-starter) | [**Event Rental**](https://goomrobot.com/en/services/robot-rental.html?utm_source=github&utm_medium=readme_top_r64&utm_campaign=unitree-go2-edu-ros2-starter) *(H1-2/H2/H2-X research & static display only; stage choreography uses G1/R1)*
+> **48-Pt Inspected Used Unitree Export**: [**JiFuBao (`robotandpet.com`) 48-Pt Video Inspection**](https://robotandpet.com/en/guides/48-point-video-inspection.html?utm_source=github&utm_medium=readme_top_r64&utm_campaign=unitree-go2-edu-ros2-starter) | [**Unitree Stock Guide**](https://robotandpet.com/guides/brand-unitree.html?utm_source=github&utm_medium=readme_top_r64&utm_campaign=unitree-go2-edu-ros2-starter)
+> **Custom Dev & Shanghai Showroom**: [**Go2 EDU / B2 ROS 2 Patrol & Lab Dev**](https://www.lllrobots.com/solutions/power-grid-substation-inspection.html?utm_source=github&utm_medium=readme_top_r64&utm_campaign=unitree-go2-edu-ros2-starter) | [**Book Shanghai Showroom Visit**](https://www.lllrobots.com/en/shanghai-showroom.html?utm_source=github&utm_medium=readme_top_r64&utm_campaign=unitree-go2-edu-ros2-starter)
+
+| Quick Spec | Verified Engineering Scope |
+|---|---|
+| **Target Hardware** | Unitree Go2 EDU / B2 (Go2 AIR/PRO lack low-level SDK2) *(B2/B2-W standard IP67 != B2-Ex)* |
+| **Core Stack** | ROS 2 Humble/Jazzy, CycloneDDS, unitree_sdk2 starter |
+| **Local Verification** | `python3 -m unittest discover -s tests` |
 <!-- JIFUBAO_TOP_DESK:END -->
 
 This repository provides a safe, hardware-verified **Unitree Go2 EDU ROS 2 onboarding** starter kit for Ubuntu 22.04, ROS 2 Humble, and Eclipse CycloneDDS 0.10.2 in 2026. Maintained by **GUMA Robotics (Shanghai)**—builders of **Robots Studio**, **Motion Studio**, and **DAQ Center**—it includes 3 engineering guides, 2 pre-flight configs, and 3 read-only diagnostic scripts that cut 80% of first-day Go2 EDU network, CycloneDDS, and trim-selection mistakes without sending unverified actuator commands.
